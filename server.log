@@ -1,0 +1,7 @@
+
+> backend-boilerplate-prisma@1.0.0 dev
+> ts-node-dev --files src/index.ts
+
+[INFO] 05:37:32 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.2)
+Server listening on port 8000 in development
+✅ Connected to SQLite database via Prisma
